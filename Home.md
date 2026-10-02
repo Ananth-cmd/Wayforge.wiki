@@ -16,10 +16,7 @@ floor plan image → C++ engine → building.wfb → Unity Studio (check, name r
 | Build and run the tests | [Build and Test](Build-and-Test) |
 | Use the Unity Studio | [Studio User Guide](Studio-User-Guide) |
 | See how the code fits together | [Architecture](Architecture) |
-| See how an image becomes a building | [Pipeline](Pipeline) |
-| Learn the Git / branch rules | [Git Workflow](Git-Workflow) |
-| Check what's due | [Milestones and Deliverables](Milestones-and-Deliverables) |
-| Fix a problem | [Troubleshooting](Troubleshooting) |
+
 
 ## Project status
 | Area | Status |
