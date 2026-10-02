@@ -14,14 +14,3 @@
 **Technical**
 - [Architecture](Architecture)
 - [Libraries and Tools](Libraries-and-Tools)
-
-**Team process**
-- [Git Workflow](Git-Workflow)
-- [Coding Standards](Coding-Standards)
-- [Testing and CI](Testing-and-CI)
-- [Meeting Notes](Meeting-Notes)
-- [Decision Log](Decision-Log)
-
-**Help**
-- [Troubleshooting](Troubleshooting)
-- [Glossary](Glossary)
