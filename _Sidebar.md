@@ -4,7 +4,6 @@
 **Project**
 - [Project Overview](Project-Overview)
 - [Team and Roles](Team-and-Roles)
-- [Milestones and Deliverables](Milestones-and-Deliverables)
 - [Roadmap](Roadmap)
 
 **Getting started**
@@ -15,7 +14,6 @@
 **Technical**
 - [Architecture](Architecture)
 - [Pipeline](Pipeline)
-- [File Format](File-Format)
 - [C API Reference](C-API-Reference)
 - [Libraries and Tools](Libraries-and-Tools)
 
