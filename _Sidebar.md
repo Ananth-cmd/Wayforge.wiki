@@ -13,8 +13,6 @@
 
 **Technical**
 - [Architecture](Architecture)
-- [Pipeline](Pipeline)
-- [C API Reference](C-API-Reference)
 - [Libraries and Tools](Libraries-and-Tools)
 
 **Team process**
