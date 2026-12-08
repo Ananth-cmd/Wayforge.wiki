@@ -1,5 +1,3 @@
-# Architecture
-
 ## The big picture
 ```
                          ┌──────────────── team server (https) ────────────────┐
