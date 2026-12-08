@@ -1,5 +1,3 @@
-# Studio Guide
-
 The **Studio** (https://wayforgestudio.duckdns.org) is where a building manager turns floor plans into a building visitors can navigate. It asks for the team login. The top right says **Connected to the Studio server** when everything is working.
 
 The site has its own **How to use** page, and the editor opens with a short walkthrough.
