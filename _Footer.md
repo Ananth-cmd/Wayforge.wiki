@@ -1,1 +1,1 @@
-Wayforge · CSD3401 / UXG3400 · <Team name> · Questions? Ask in <team chat channel> · [Edit this wiki](Home)
+Wayforge · CSD3401 / UXG3400 · Team 27 · [Studio](https://wayforgestudio.duckdns.org) · [Navigator](https://navigation.duckdns.org)
