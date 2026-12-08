@@ -1,3 +1,5 @@
+# Project Overview
+
 ## The problem
 GPS doesn't work indoors. People get lost in big buildings like campuses, hospitals and malls. Indoor navigation usually needs special hardware (beacons) and weeks of making maps by hand.
 
@@ -10,6 +12,8 @@ Every building already has **floor plans**, like the fire-escape map on the wall
 5. Visitors use the **Navigator** website on their phone: "You are here" (picked from a list or by scanning a QR code), then directions to any room.
 
 Nothing to install for either of them: both are websites.
+
+![Three floors of block E2 as pictures, the same building named in the Studio, and a route on a phone](images/how-it-works.png)
 
 ## Who uses it
 | User | What they do | Where |

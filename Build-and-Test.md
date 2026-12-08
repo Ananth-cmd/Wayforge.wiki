@@ -1,3 +1,5 @@
+# Build and Test
+
 | Where | Command (from `wayforge/`) |
 |---|---|
 | Windows | `cmake -S core -B build/desktop` · `cmake --build build/desktop --config Release` · `ctest --test-dir build/desktop -C Release` |

@@ -1,3 +1,5 @@
+# Team and Roles
+
 Team 27, CSD3401 / UXG3400.
 
 | Name | Main areas |
@@ -7,6 +9,6 @@ Team 27, CSD3401 / UXG3400.
 | **Katie Lim** | The Studio website and its server, the Unity Studio editor tool, putting the Studio on the team server (HTTPS, login, backups) |
 | **Joel Chua** | Build pipeline (CMake, GitHub Actions, Docker), navigation graph and routes (`wf_graph`), golden-file tests, the Navigator's server setup |
 | **Kervin Ong** | The native bridge (`wf_api`, the C functions Unity calls), the Navigator's API (`backend/`) that serves published buildings and routes |
-| **Chen Bo Tao, Hakim** | Early phone app prototype (Unity Android), before the Navigator became a website. Designers for both websites. Product manager and Design lead respectively. UI/UX |
+| **Chen Bo Tao, Hakim** | Early phone app prototype (Unity Android), before the Navigator became a website |
 
 Most files also say who wrote them in their header (`\author` and `Contribution`).

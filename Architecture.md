@@ -1,17 +1,7 @@
-## The big picture
-```
-                         ┌──────────────── team server (https) ────────────────┐
-Building manager ─► Studio website ─/api─► Studio server ──runs──► wf_cli (C++ engine)
-                    (React)               (Node)                    build · graph · route
-                      │ 3D tab              │ drafts, history, published .wfb
-                      ▼                     ▼ GET /api/published
-                 3D viewer            Navigator API ──runs──► wf_cli route
-                 (Unity WebGL)        (Node + TypeScript)
-                                            ▼
-Visitor ─────────────────────────► Navigator website (React + three.js)
+# Architecture
 
-AI assistant ─https /mcp─► MCP server (Node, own sign-in) ──► Studio server
-```
+## The big picture
+![Who talks to what: the Studio, MCP server and Navigator websites, the two servers, and wf_cli, all on the team server](images/architecture.png)
 
 ## The parts
 | Part | Folder | Built with | Job |
@@ -41,6 +31,10 @@ Each layer only uses the ones below it.
 | `wf_api` | C functions for Unity (`wayforge.dll` / `libwayforge.so`) |
 
 How a picture becomes a building: grey → ink → tidy (remove text, door arcs and leaves) → thin to centre lines → straight lines → walls, doors (gaps 0.5–1.9 m), rooms (closed spaces; narrow ones are corridors), stairs (evenly spaced treads), lifts (a box with an X) → exits → walking paths → `.wfb`.
+
+![The engine's steps on block E2, Level 1, from wf_cli debug: picture, ink, tidy, centre lines, straight lines, rooms](images/engine-steps.png)
+
+`wf_cli debug plan.png out/` saves these pictures for any floor plan, to see which step went wrong.
 
 ## The building file (`.wfb`)
 One JSON file per building: levels with walls, doors and windows (stored as "this wall, this far along"), rooms, walking points and paths, starting points; stair and lift links between levels; optional `site` with the surroundings. Units are metres. Full description in the repo: `wayforge/docs/fileformat.md`.

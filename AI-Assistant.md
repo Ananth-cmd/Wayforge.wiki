@@ -1,3 +1,5 @@
+# AI Assistant
+
 Building managers can connect their own AI assistant (such as Claude) to the Studio and ask it to work on their buildings in plain words, instead of clicking through every room. It works through **MCP** (Model Context Protocol), the standard way AI assistants connect to other apps.
 
 > "Number the unnamed rooms on Level 1 from E2-01-01, west to east. Show me first."
@@ -12,6 +14,10 @@ The Studio's **Connect AI** tab shows the link: `https://wayforgestudio.duckdns.
 - **Claude Code**: `claude mcp add --transport http wayforge https://wayforgestudio.duckdns.org/mcp`, then `/mcp` to sign in.
 
 Nothing to install, and the assistant runs on the manager's own AI account.
+
+| The Studio's Connect AI tab | The Wayforge sign-in page |
+|---|---|
+| ![The Connect AI page with the connector link and steps](images/ai-connect-page.png) | ![Sign in to Wayforge Studio: Claude wants to read and edit the buildings](images/ai-signin.png) |
 
 ## What it can do
 | | Tools |
