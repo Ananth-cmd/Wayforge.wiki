@@ -1,5 +1,3 @@
-# Libraries and Tools
-
 ## Engine (C++)
 | Library | Version | Used for |
 |---|---|---|
