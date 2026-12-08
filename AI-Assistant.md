@@ -1,5 +1,3 @@
-# AI Assistant
-
 Building managers can connect their own AI assistant (such as Claude) to the Studio and ask it to work on their buildings in plain words, instead of clicking through every room. It works through **MCP** (Model Context Protocol), the standard way AI assistants connect to other apps.
 
 > "Number the unnamed rooms on Level 1 from E2-01-01, west to east. Show me first."
