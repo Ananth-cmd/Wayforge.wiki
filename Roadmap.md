@@ -1,5 +1,3 @@
-# Roadmap
-
 Where Wayforge started, where it is now, and what's left.
 
 ## From the first plan to now
