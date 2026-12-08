@@ -1,5 +1,3 @@
-# Setup Guide
-
 For running Wayforge on your own computer. To just use it, open the live sites from [Home](Home). The full step-by-step version is `wayforge/README.txt` in the repo.
 
 ## Tools
