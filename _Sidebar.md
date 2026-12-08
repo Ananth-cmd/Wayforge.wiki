@@ -6,11 +6,13 @@
 - [Team and Roles](Team-and-Roles)
 - [Roadmap](Roadmap)
 
-**Getting started**
+**Using it**
+- [Studio Guide](Studio-User-Guide)
+- [Navigator Guide](Navigator-Guide)
+- [AI Assistant](AI-Assistant)
+
+**Developers**
 - [Setup Guide](Setup-Guide)
 - [Build and Test](Build-and-Test)
-- [Studio User Guide](Studio-User-Guide)
-
-**Technical**
 - [Architecture](Architecture)
 - [Libraries and Tools](Libraries-and-Tools)
