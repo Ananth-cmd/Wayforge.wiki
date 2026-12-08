@@ -2,6 +2,8 @@
 
 **Floor plan in, navigable building out.**
 
+![The SIT Punggol campus in the Navigator's 3D view: the W and E blocks, link bridges, roads and the park](images/home-campus-3d.jpg)
+
 Wayforge turns floor plan pictures into a building you can find your way around. A building manager uploads one picture per floor in the **Studio** website, fixes and names the rooms, and publishes. Visitors open the **Navigator** website on their phone, say where they are (or scan a QR code), pick a room and follow walking directions on a 2D or 3D map.
 
 | | |
@@ -9,11 +11,7 @@ Wayforge turns floor plan pictures into a building you can find your way around.
 | **Studio** (for building managers) | https://wayforgestudio.duckdns.org (team login) |
 | **Navigator** (for visitors) | https://navigation.duckdns.org |
 
-```
-floor plan pictures ─► C++ engine (wf_cli) ─► building.wfb ─► Studio: fix, name, publish ─► Navigator: directions
-                                                     ▲
-                                  AI assistant ──────┘  (Claude connector: name rooms, check, map the building)
-```
+![From floor plan pictures, to the Studio where the rooms are named, to directions on a phone](images/how-it-works.png)
 
 The demo building is a replica of the **SIT Punggol campus**: 10 blocks, 82 floor plans, link bridges, and the roads, park and MRT around it.
 
@@ -44,4 +42,4 @@ The demo building is a replica of the **SIT Punggol campus**: 10 blocks, 82 floo
 | AI assistant: small plan edits and publishing | 🔜 Next |
 | Reading room names from the text on the drawing | 💡 Later |
 
-_Last updated: 8 December 2026_ by Ananthan Elangovan
+_Last updated: 8 December 2026_
