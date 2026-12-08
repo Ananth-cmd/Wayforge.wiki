@@ -2,7 +2,7 @@
 
 **Floor plan in, navigable building out.**
 
-![The SIT Punggol campus in the Navigator's 3D view: the W and E blocks, link bridges, roads and the park](images/home-campus-3d.jpg)
+![The SIT Punggol campus in the Navigator's 3D view: the W and E blocks, link bridges, roads and the park](<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b7261722-781b-4d1b-b91c-3f49e2b716e1" />)
 
 Wayforge turns floor plan pictures into a building you can find your way around. A building manager uploads one picture per floor in the **Studio** website, fixes and names the rooms, and publishes. Visitors open the **Navigator** website on their phone, say where they are (or scan a QR code), pick a room and follow walking directions on a 2D or 3D map.
 
