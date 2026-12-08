@@ -1,31 +1,47 @@
-# Wayforge Wiki
+# Wayforge
 
 **Floor plan in, navigable building out.**
 
-Wayforge turns a picture of a floor plan (scan, photo or SVG) into a digital building: walls, doors, rooms and floors. Building owners set it up in the **Wayforge Studio** (Unity), and visitors will use a **phone app** with QR codes to find their way indoors.
+Wayforge turns floor plan pictures into a building you can find your way around. A building manager uploads one picture per floor in the **Studio** website, fixes and names the rooms, and publishes. Visitors open the **Navigator** website on their phone, say where they are (or scan a QR code), pick a room and follow walking directions on a 2D or 3D map.
+
+| | |
+|---|---|
+| **Studio** (for building managers) | https://wayforgestudio.duckdns.org (team login) |
+| **Navigator** (for visitors) | https://navigation.duckdns.org |
 
 ```
-floor plan image → C++ engine → building.wfb → Unity Studio (check, name rooms) → phone app
+floor plan pictures ─► C++ engine (wf_cli) ─► building.wfb ─► Studio: fix, name, publish ─► Navigator: directions
+                                                     ▲
+                                  AI assistant ──────┘  (Claude connector: name rooms, check, map the building)
 ```
+
+The demo building is a replica of the **SIT Punggol campus**: 10 blocks, 82 floor plans, link bridges, and the roads, park and MRT around it.
 
 ## Start here
 | I want to… | Go to |
 |---|---|
-| Understand the project | [Project Overview](Project-Overview) |
-| Set up my computer | [Setup Guide](Setup-Guide) |
-| Build and run the tests | [Build and Test](Build-and-Test) |
-| Use the Unity Studio | [Studio User Guide](Studio-User-Guide) |
-| See how the code fits together | [Architecture](Architecture) |
-
+| Understand what Wayforge is and why | [Project Overview](Project-Overview) |
+| Set up a building in the Studio | [Studio Guide](Studio-User-Guide) |
+| Find my way with the Navigator | [Navigator Guide](Navigator-Guide) |
+| Let an AI assistant work on my buildings | [AI Assistant](AI-Assistant) |
+| See how the parts fit together | [Architecture](Architecture) |
+| Run it on my own computer | [Setup Guide](Setup-Guide) |
+| Build the engine and run the tests | [Build and Test](Build-and-Test) |
+| See what's done and what's left | [Roadmap](Roadmap) |
+| Know who built what | [Team and Roles](Team-and-Roles) |
 
 ## Project status
 | Area | Status |
 |---|---|
-| Image → walls, doors, rooms (C++) | ✅ Working |
-| Unity Studio: import, 2D view, room editing, 3D | ✅ Working |
-| Save building to `.wfb` from Studio | 🔜 Next |
-| Multiple floors | 🔜 Planned |
-| Navigation / routing (`wf_graph`) | 🔜 Planned |
-| QR codes + phone app | 🔜 Planned |
+| Floor plan picture → walls, doors, windows, rooms, stairs, lifts (C++ engine) | ✅ Working |
+| Many floors, linked by stairs and lifts | ✅ Working |
+| Walking routes, step-free routes, nearest exit | ✅ Working |
+| Studio website: upload, crop, measure, edit, 3D view, save, publish | ✅ Working |
+| Navigator website: search, directions, 2D / 3D map, QR start points, saved places | ✅ Working |
+| SIT Punggol campus replica with its surroundings | ✅ Working |
+| Both websites live on the team server with HTTPS | ✅ Working |
+| AI assistant connector (MCP): read, name rooms, undo, place on the map | ✅ New |
+| AI assistant: small plan edits and publishing | 🔜 Next |
+| Reading room names from the text on the drawing | 💡 Later |
 
-_Last updated: <28/09/26> by <Ananthan Elangovan>_
+_Last updated: 8 December 2026_ by Ananthan Elangovan
