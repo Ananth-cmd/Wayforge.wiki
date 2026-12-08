@@ -1,5 +1,3 @@
-# Team and Roles
-
 Team 27, CSD3401 / UXG3400.
 
 | Name | Main areas |
