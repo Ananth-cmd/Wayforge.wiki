@@ -1,5 +1,3 @@
-# Navigator Guide
-
 The **Navigator** (https://navigation.duckdns.org) is what visitors use. It works in the phone's browser, nothing to install, and shows the buildings published in the Studio (the demo is the SIT Punggol campus).
 
 ## Find your way
