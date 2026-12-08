@@ -1,5 +1,3 @@
-# Project Overview
-
 ## The problem
 GPS doesn't work indoors. People get lost in big buildings like campuses, hospitals and malls. Indoor navigation usually needs special hardware (beacons) and weeks of making maps by hand.
 
